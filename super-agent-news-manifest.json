@@ -1,0 +1,81 @@
+{
+  "citations": [
+    {
+      "source": "cnbc.com",
+      "title": "DoorDash lets customers use photos, prompts to order food and book reservations in latest AI push",
+      "url": "https://www.cnbc.com/"
+    },
+    {
+      "source": "techcrunch.com",
+      "title": "DoorDash\u2019s new AI chatbot lets you order with prompts and photos",
+      "url": "https://techcrunch.com/"
+    },
+    {
+      "source": "consumeraffairs.com",
+      "title": "How Google\u2019s Gemini can order dinner and book your ride",
+      "url": "https://www.consumeraffairs.com/"
+    },
+    {
+      "source": "zamin.uz",
+      "title": "Google introduces new Gemini Spark AI agent for Mac users",
+      "url": "https://zamin.uz/"
+    },
+    {
+      "source": "pcmag.com",
+      "title": "Yelp's AI Assistant Now Helps Reserve Tables, Book Appointments, Order Food",
+      "url": "https://www.pcmag.com/"
+    }
+  ],
+  "design_plan": "rng=42; hero_centered=true; AIDA=checked; bento_density=grid-auto-flow:dense; hero_math=1120px max-width; contrast=black/white CTAs; animations=guarded",
+  "generated_at": "2026-07-01T23:13:07.212867+00:00",
+  "headline": "Order food with AI \u2014 without juggling delivery apps",
+  "site_brief": {
+    "audience": "people who want an AI assistant to order meals, groceries, and delivery without babysitting apps",
+    "canonical_url": "https://app.getsupers.com/use-cases/order-food-with-ai/",
+    "cluster_links": [
+      {
+        "slug": "order-food-with-ai",
+        "title": "Order food with AI",
+        "url": "https://app.getsupers.com/use-cases/order-food-with-ai/"
+      },
+      {
+        "slug": "book-rides-with-ai",
+        "title": "Book rides with AI",
+        "url": "https://app.getsupers.com/use-cases/book-rides-with-ai/"
+      },
+      {
+        "slug": "text-message-ai-assistant",
+        "title": "Text message AI assistant",
+        "url": "https://app.getsupers.com/use-cases/text-message-ai-assistant/"
+      },
+      {
+        "slug": "meta-display-ai-assistant",
+        "title": "Meta Display AI assistant",
+        "url": "https://app.getsupers.com/use-cases/meta-display-ai-assistant/"
+      },
+      {
+        "slug": "ai-agent-build-websites",
+        "title": "AI agent to build websites",
+        "url": "https://app.getsupers.com/use-cases/ai-agent-build-websites/"
+      },
+      {
+        "slug": "computer-use-cache",
+        "title": "Computer-use cache",
+        "url": "https://app.getsupers.com/use-cases/computer-use-cache/"
+      }
+    ],
+    "goal": "Create an indexable SEO use-case page in the /use-cases/ cluster. Target the practical query 'Order food with AI', show the exact job-to-be-done, and explain how Super can perform the workflow with real computer use and a reusable computer-use cache. Include sibling use-case links so the cluster feels intentional, crawlable, and useful.",
+    "kind": "use_case",
+    "queries": [
+      "AI assistant order food delivery",
+      "personal AI agent order food",
+      "AI agent groceries delivery",
+      "computer use AI agent ordering food"
+    ],
+    "route_prefix": "use-cases",
+    "slug": "order-food-with-ai",
+    "title": "Order food with AI",
+    "use_case_intent": "show how Super can coordinate food ordering across delivery apps, preferences, addresses, payment confirmation, and repeat orders"
+  },
+  "summary": "This use\u2011case page shows how Super acts as a personal AI agent that can order meals and groceries across delivery sites using real computer control. It\u2019s built for people who want repeat food orders handled reliably, with preferences remembered through a reusable computer-use cache."
+}
